@@ -19,6 +19,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    nvf = {
+      url = "github:NotAShelf/nvf";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # noctalia = {
     #   url = "github:noctalia-dev/noctalia";
     #   inputs.nixpkgs.follows = "nixpkgs";
