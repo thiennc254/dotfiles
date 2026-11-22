@@ -10,11 +10,11 @@ _: {
       };
     };
 
-    gestures = {
-      hot-corners = {
-        enable = false;
-      };
-    };
+    # gestures = {
+    #   hot-corners = {
+    #     enable = false;
+    #   };
+    # };
 
     outputs = {
       "HDMI-A-1" = {

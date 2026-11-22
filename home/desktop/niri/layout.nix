@@ -23,7 +23,7 @@ _: {
       border = {
         enable = true;
         width = 5;
-        active.color = "#73daca80";
+        active.color = "#1e1e2eff";
         inactive.color = "#1e1e2ebf";
         urgent.color = "#f38ba8";
       };

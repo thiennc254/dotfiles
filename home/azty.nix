@@ -5,8 +5,6 @@
 }: {
   imports = [
     inputs.niri.homeModules.niri
-    inputs.nvf.homeManagerModules.default
-
     ./core
     ./desktop
     ./dev

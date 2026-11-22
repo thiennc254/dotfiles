@@ -1,19 +1,16 @@
-{pkgs, ...}: {
-  programs.niri = {
-    enable = true;
-    package = pkgs.niri;
-  };
+{
+  pkgs,
+  inputs,
+  ...
+}: {
+  imports = [inputs.umbriel.nixosModules.default];
 
-  programs.uwsm = {
-    enable = true;
-    waylandCompositors = {
-      niri = {
-        prettyName = "Niri";
-        comment = "Niri Scrollable Tiling Compositor managed by UWSM";
-        binPath = "/run/current-system/sw/bin/niri";
-        extraArgs = ["--session"];
-      };
+  programs = {
+    niri = {
+      enable = true;
+      package = pkgs.niri;
     };
+    umbriel.enable = true;
   };
 
   xdg.portal = {

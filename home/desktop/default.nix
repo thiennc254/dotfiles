@@ -5,5 +5,6 @@ _: {
     ./uwsm.nix
     ./wayland-shell.nix
     ./niri
+    ./umbriel
   ];
 }

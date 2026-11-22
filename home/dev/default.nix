@@ -3,6 +3,6 @@ _: {
     ./git.nix
     ./tools.nix
     ./lsp.nix
-    ./nvim
+    ./nvim.nix
   ];
 }
