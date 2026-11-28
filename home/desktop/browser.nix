@@ -1,4 +1,9 @@
-_: {
+{pkgs, ...}: {
+  home.packages = with pkgs; [
+    brave
+    chromium
+  ];
+
   programs.firefox = {
     enable = true;
 
