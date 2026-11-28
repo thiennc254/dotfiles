@@ -31,8 +31,5 @@
     kdePackages.kdegraphics-thumbnailers
     mpv
     imv
-
-    brave
-    chromium
   ];
 }
