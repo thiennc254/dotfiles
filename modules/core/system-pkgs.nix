@@ -21,6 +21,7 @@
     dnsutils
     ethtool
     mtr
+    pipewire
 
     # File & Disk Rescue
     vim

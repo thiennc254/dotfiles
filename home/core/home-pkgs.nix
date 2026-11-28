@@ -25,6 +25,7 @@
     scrcpy
     android-tools
     localsend
+    cheese
 
     kdePackages.dolphin
     kdePackages.kdegraphics-thumbnailers
@@ -32,6 +33,6 @@
     imv
 
     brave
-    cheese
+    chromium
   ];
 }
